@@ -8,4 +8,14 @@ bu farktan dolayı klasör yolunu değiştirmeyin.
 
 ![Msys2_Web](msys2_1.png)
 
+Kurulum tamamlandıktan sonra başlat menüsünden **Msys2 MinGW 64-bit** programını çalıştırın.
+Gelen ekranda aşağıdaki komut ile ilk kurulum scriptini indirin.
+
+**wget https://github.com/OpenIoTAcademy/Training_Kayanyazisaat/wiki/ilk_kurulum_script.sh**
+
+İndirme işlemi bittikten sonra
+
+`./ilk_kurulum_script.sh` 
+
+komutunu vererek otomatik kurulumu başlatın.
   
