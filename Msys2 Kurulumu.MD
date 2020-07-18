@@ -18,4 +18,5 @@ Gelen ekranda aşağıdaki komut ile ilk kurulum scriptini indirin.
 `./ilk_kurulum_script.sh` 
 
 komutunu vererek otomatik kurulumu başlatın.
-  
+
+![Msys2_script](msys2_2.png)
