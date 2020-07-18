@@ -19,8 +19,8 @@ tool_path=/c/ARM/gcc-arm-none-eabi-7/bin/
 bash_old=$(cat ~/.bashrc | grep -w '^PATH=$PATH')
 
 if [ -z "$bash_old" ]; then
-	bash_old='PATH=$PATH'
-	echo $bash_old >> ~/.bashrc
+   bash_old='PATH=$PATH'
+   echo $bash_old >> ~/.bashrc
 fi
 
 pacman -S make cmake nano jsoncpp-devel p7zip mingw-w64-x86_64-gcc mingw-w64-x86_64-ruby mingw-w64-x86_64-gdb openssh vim --noconfirm --needed
